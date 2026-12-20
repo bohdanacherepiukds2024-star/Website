@@ -1,0 +1,17 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body,h1,h2{margin:0}body{background:#fae1bd;color:#301513;font:16px/1.4 Georgia,serif}.scene{width:100%;position:relative;overflow:hidden;isolation:isolate}.m{display:none;background:linear-gradient(#f9e1bd 24.519%,#938570 76.45%,#f9e1bd 94.71%)}.layer,.scene section,.hit{position:absolute;display:block}.layer,.scene section{pointer-events:none}.layer img{display:block;width:100%;height:100%}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}button,input,textarea,select{font:inherit;color:inherit}button,.hit{border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}.hit{border-radius:4px;transition:background .18s}.hit:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #1587c9;outline-offset:2px}.hit:hover,.hit:focus-visible{background:#fff7d72b}.city:hover{background:#7d090916}
+dialog{color:inherit;background:#f8e4c4;border:1px solid #7d0909;padding:28px;width:min(92vw,460px);max-height:92dvh;box-shadow:0 14px 90px #190d0770}dialog::backdrop{background:#160c0ada}body:has(dialog[open]){overflow:hidden}dialog h2{color:#790d0b;font-size:clamp(20px,4vw,28px);text-transform:uppercase;padding-right:32px;letter-spacing:.05em;margin:0 0 16px}.close{position:absolute;right:10px;top:10px;width:44px;height:44px;font:32px Georgia}label{display:block;margin:8px 0}input,select,textarea{width:100%;background:#fff6e2;border:1px solid #baa485;border-radius:3px;padding:8px;display:block}dialog p{font:14px/1.45 system-ui;color:#57392b}.primary{display:block;background:#7d0909;color:#fff2ba;text-decoration:none;text-align:center;padding:12px;width:100%;margin:12px 0 0}.primary:hover{background:#530607}#edit{margin-top:15px;text-decoration:underline}#viewer{width:min(92vw,700px)}.images,.controls,nav{display:flex;align-items:center;justify-content:center;gap:12px}.images img{max-width:100%;height:min(55vh,520px);min-width:0;object-fit:contain}.controls{margin-top:12px;gap:20px}.controls button{width:48px;font-size:26px;background:#7d0909;color:#ffe9ba}[hidden]{display:none!important}.boards{background:#d6ccbb}.board{scroll-margin-top:58px}nav{background:#7d0909;position:sticky;top:0;z-index:2;padding:16px 3%;gap:4vw;font-size:clamp(12px,2.9vw,18px)}nav a{color:#fae1bd;text-decoration:none}nav a:hover{text-decoration:underline}
+@media(max-width:740px){.m{display:block}.d{display:none}dialog{padding:22px 18px}.hit{border-radius:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+#reading p{font:18px/1.5 Georgia,serif}.hit[data-read]{cursor:zoom-in}.hit[data-read]:hover{background:transparent}
+
+/* Consistent spacing inside the existing controls and galleries. */
+dialog{padding:32px}
+dialog h2{margin-bottom:20px}
+form label{margin:0 0 12px}
+form input,form select,textarea{margin-top:4px;padding:10px 12px}
+dialog p{margin:16px 0}
+.controls,.images{gap:16px}
+.controls{margin-top:16px}
+.primary{margin-top:16px}
+.boards main{display:grid;gap:clamp(12px,2vw,32px)}
+@media(max-width:740px){dialog{padding:24px 20px}.controls,.images{gap:12px}}
